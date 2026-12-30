@@ -1,6 +1,7 @@
 payload:
   - '+.52pt.site'
   - '+.avistaz.to'
+  - '+.hdarea.club'
   - '+.coinsight.ai'
   - '+.dolphinx.ai'
   - '+.plisio.net'
